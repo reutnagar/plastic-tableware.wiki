@@ -23,4 +23,5 @@
 
 </br>[risk table](https://github.com/reutnagar/plastic-tableware/wiki/Risk table)
 </br>
- [risk managment](https://github.com/reutnagar/plastic-tableware/blob/master/risk%20managment.pdf)
+</br>[product documentation](https://github.com/reutnagar/plastic-tableware/blob/master/pruduct%20%20documentation.pdf)
+</br>[risk managment](https://github.com/reutnagar/plastic-tableware/blob/master/risk%20managment.pdf)
