@@ -3,7 +3,7 @@
 </div>
 
 הנתונים יישמרו בMongo database:
-במבנה הבא:
+במבנה הבא:<br/>
 •	Item
 •	Customer
 •	Order
