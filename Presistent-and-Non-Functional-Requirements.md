@@ -1,7 +1,7 @@
 <div dir="rtl">
 <div>
 </div>
-
+**Presistent **<br/>
 הנתונים יישמרו בMongo database:
 במבנה הבא:<br/>
 •	Item<br/>
@@ -15,7 +15,7 @@
 כל הממשק של ה DB מתממשק עם ה ID
 
 
-Non Functional Requirements<br/>
+**Non Functional Requirements**<br/>
 
 •	קל לשימוש: ממשק פשוט ,ניתן להבין במהירות.<br/>
 •	תאימות: ניתן להשתמש על כל מיני דפדפנים.<br/>
