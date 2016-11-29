@@ -1,1 +1,1 @@
-![](https://drive.google.com/open?id=0B1-RvbY0SK-IT2dUNzNFSXd4WjQ)
+[risk table](https://drive.google.com/open?id=0B1-RvbY0SK-IT2dUNzNFSXd4WjQ)
