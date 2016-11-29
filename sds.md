@@ -23,4 +23,4 @@
 
 </br>[risk table](https://github.com/reutnagar/plastic-tableware/wiki/Risk table)
 </br>
- ![risk management](https://github.com/reutnagar/plastic-tableware/blob/master/risk%20managment.pdf)
+  ![risk managment](https://github.com/reutnagar/plastic-tableware/wiki/risk%20managment.pdf)
