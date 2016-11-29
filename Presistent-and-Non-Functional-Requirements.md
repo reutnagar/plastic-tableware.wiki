@@ -1,7 +1,7 @@
 <div dir="rtl">
 <div>
 </div>
-**Presistent **<br/>
+**Presistent**<br/>
 הנתונים יישמרו בMongo database:
 במבנה הבא:<br/>
 •	Item<br/>
