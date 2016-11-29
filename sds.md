@@ -57,4 +57,3 @@
 
 </br>[שמירת נתונים – Persistence](https://github.com/reutnagar/plastic-tableware/wiki/Presistent)
 
-</br> תוכנית בדיקות ותיעוד
