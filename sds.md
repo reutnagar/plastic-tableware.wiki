@@ -11,6 +11,6 @@
 ###**תוכן**</br>
 </br>[UML תיאור מבנה הפרויקט בעזרת דיאגראמות](https://github.com/reutnagar/plastic-tableware/wiki/uml)
 
-שמירת נתונים – Persistence
+</br>שמירת נתונים – Persistence
 
-(תוכנית בדיקות ותיעוד (ראשונית
+</br>(תוכנית בדיקות ותיעוד (ראשונית
