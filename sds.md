@@ -8,8 +8,8 @@
 -
 -
 -
-</br>**### תוכן**
-[UML תיאור מבנה הפרויקט בעזרת דיאגראמות](https://github.com/reutnagar/plastic-tableware/wiki/uml)
+###**תוכן**</br>
+</br>[UML תיאור מבנה הפרויקט בעזרת דיאגראמות](https://github.com/reutnagar/plastic-tableware/wiki/uml)</br>
 
 שמירת נתונים – Persistence
 
