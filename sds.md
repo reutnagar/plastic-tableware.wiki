@@ -22,4 +22,5 @@
 </br>[שמירת נתונים – Persistence](https://github.com/reutnagar/plastic-tableware/wiki/Presistent-and-Non-Functional-Requirements)
 
 </br>[risk table](https://github.com/reutnagar/plastic-tableware/wiki/Risk table)
-</br> [risk managment](https://github.com/reutnagar/plastic-tableware/blob/master/risk%20managment.pdf)
+</br>
+ [risk managment](https://github.com/reutnagar/plastic-tableware/blob/master/risk%20managment.pdf)
