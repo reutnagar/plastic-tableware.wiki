@@ -21,15 +21,11 @@ The Manager (and assigned workers) will be able to log in as a Manager, an exclu
 Since this is a first experience, we will be glad to accept criticism!
 So in any case of confronting a bug or if you just want to give us some tips you have 3 ways to do it:
 
-1. kj
-2.
+   * [github issues](https://github.com/reutnagar/plastic-tableware/issues)
 
+     * through our Mail:  tableware.help@gmail.com
 
-   [github issues](https://github.com/reutnagar/plastic-tableware/issues)
-
-    2. through our Mail:  tableware.help@gmail.com
-
-    3. through the Contact Us page
+ *  through the Contact Us page
 
 
        	 
