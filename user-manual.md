@@ -2,7 +2,7 @@ user-manual
 # About Plastic-tableware project 
 (Manager’s system)
 
-### General Information:  
+### General Information:     
 
 The Plastic-tableware project was established in 2016 by an amazing team comprised of six SW students to help the online store keeper manage his store easily, in his own comfort.
 
