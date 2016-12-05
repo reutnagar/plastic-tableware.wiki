@@ -23,7 +23,7 @@ So in any case of confronting a bug or if you just want to give us some tips you
 
 *  [github issues](https://github.com/reutnagar/plastic-tableware/issues)
 
-*  through our Mail:  tableware.help@gmail.com
+*  via Email:  tableware.help@gmail.com
 
 *  through the Contact Us page
 
