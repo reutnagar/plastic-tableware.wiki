@@ -39,15 +39,12 @@ So in any case of confronting a bug or if you just want to give us some tips you
 
 # FAQ:  
 1.  Why do I need to give personal information?
-
 Your details are of great importance, as the Managers need them for making contact with you-like sending you a newsletter. We promise to keep your personal information confidential; it will only be accessible to the Managers.
 
 2.  Is it possible to access the system via mobile phones?
-
 Yes, not via a portable app, but through your browser like Chrome/ Firefox/Safari, etc.
 
 3. Can I remove myself from the users?
-
 Yes, ------------
 
 
