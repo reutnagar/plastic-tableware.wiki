@@ -1,6 +1,6 @@
 user-manual
 # About Plastic-tableware project 
-(Manager’s system)
+(Manager’s and User’s System)
 
 ### General Information:     
 
@@ -8,14 +8,21 @@ The Plastic-tableware project was established in 2016 by an amazing team compris
 
 Organizing and updating latest events like: transactions, seeing what is out of stock, popular items sold etc.
 
-Our project is also maintaining his online store, but the focus is on helping our online store keeper.
 The product is an active assignment solution. Its purpose is to improve the store keeper’s ability to maintain his store via a software program as opposed to manually.
+
+Our project is also maintaining the online store, providing a user-friendly system where an ordinary user can view the items and make a purchase online. The service caters to home shoppers as well as retail buyer. Anyone that is interested in making a purchase online. But the focus is on helping our online store keeper. 
 
 ### Install
 
-No Need! All you need to do is to Login (see below).                                                                     The product will work in the Internet environment optimized for all browsers on desktop computers and laptops.
+No Need! All you need to do is to Register & Login (see below).                                                                     The product will work in the Internet environment optimized for all browsers on desktop computers and laptops.
 
-### Logging In
+### Registration and  Logging In
+
+The System contains two main users:
+A user will have to register by filling in personal details:
+username, password, full name, ID, user type, telephone, email and address.
+After logging in:
+------------------missing things here according to how the site works----------------------------
 
 The Manager (and assigned workers) will be able to log in as a Manager, an exclusive login for Managers.
 
@@ -29,6 +36,15 @@ So in any case of confronting a bug or if you just want to give us some tips you
 *  via Email:  tableware.help@gmail.com
 
 *  through the Contact Us page
+
+FAQ:  
+1. Why do I need to give personal information?
+Your details are of great importance, as the Managers need them for making contact with you-like sending you a newsletter. We promise to keep your personal information confidential; it will only be accessible to the Managers.
+3. Is it possible to access the system via mobile phones?
+Yes, not via a portable app, but through your browser like Chrome/ Firefox/Safari, etc.
+4. Can I remove myself from the users?
+Yes, 
+
 
 
        	 
