@@ -4,7 +4,8 @@ user-manual
 
 ### General Information:  
 
-The Plastic-tableware project was established in 2016 by an amazing team comprised of six SW students to help the online store keeper manage his store easily, in his own comfort.  Organizing and updating latest events like: transactions, seeing what is out of stock, popular items sold etc.
+The Plastic-tableware project was established in 2016 by an amazing team comprised of six SW students to help the online store keeper manage his store easily, in his own comfort.
+Organizing and updating latest events like: transactions, seeing what is out of stock, popular items sold etc.
 Our project is also maintaining his online store, but the focus is on helping our online store keeper.
 The product is an active assignment solution. Its purpose is to improve the store keeper’s ability to maintain his store via a software program as opposed to manually.
 
