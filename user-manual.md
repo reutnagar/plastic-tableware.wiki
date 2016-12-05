@@ -21,10 +21,12 @@ No Need! All you need to do is to Register & Login (see below).                 
 The System contains two main users:
 A user will have to register by filling in personal details:
 username, password, full name, ID, user type, telephone, email and address.
-After logging in:
+
 ------------------missing things here according to how the site works----------------------------
 
 The Manager (and assigned workers) will be able to log in as a Manager, an exclusive login for Managers.
+
+# After logging in
 
 ### Report a bug and give us tips \ Review
 
