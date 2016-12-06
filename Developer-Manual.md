@@ -42,14 +42,17 @@ ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSI
 # General information about directory structure and files of the project:
 
 In the Directory Code you can find the following directories and files:
+
 In the main directory, you will find the project's main web file.
 
-Managers – all of the manager's web pages.
-Volunteers - all of the volunteer's web pages.
+* Managers – all of the manager's web pages.
+* Users - all of the user's web pages.
+
+The web pages will be divided in to- HTML, CSS, JS and Image folders.
 
 # Compiling
 
-We will compile through the Visual Studio compiler.
+Using Azure – App Engine
 
 # Debugging
 
