@@ -1,4 +1,4 @@
-# About Plastic-tableware project 
+# About Plastic-tableware
 (Manager’s and User’s System)
 
 ### General Information:     
