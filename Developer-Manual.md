@@ -1,6 +1,7 @@
 Developer-Manual
 
-About Plastic-tableware SW project  
+About Plastic-tableware SW project    
+  
 
 The [Source Code ](https://github.com/reutnagar/plastic-tableware)is available in the directory code.
 
