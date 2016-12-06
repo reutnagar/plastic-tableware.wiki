@@ -18,17 +18,24 @@ No Need! All you need to do is to Register & Login (see below).                 
 ### Registration and  Logging In
 
 The System contains two main users:
+
 THE USER:  
-
 A user will have to register by filling in personal details:
-username, password, full name, ID, user type, telephone, email and address.
+username, password, full name, ID,gender, telephone, email and address.
 
-------------------missing things here according to how the site works----------------------------
+THE MANAGER:  
+The Manager (and assigned workers) will be able to log in as a Manager, an exclusive login/website for Managers.
 
-The Manager (and assigned workers) will be able to log in as a Manager, an exclusive login for Managers.
+The 2 users login through separate URLs.
 
 # After logging in
 
+THE USER:
+The user can view items, search item, add or remove items to cart,view cart, add send a comment to the system.   
+
+THE MANAGER:
+The manager can view Orders, Stock, Data and all the Users.
+ 
 ### Report a bug and give us tips \ Review
 
 Since this is a first experience, we will be glad to accept criticism!
@@ -48,7 +55,7 @@ Your details are of great importance, as the Managers need them for making conta
 Yes, not via a portable app, but through your browser like Chrome/ Firefox/Safari, etc.
 
 3. Can I remove myself from the users?
-Yes, ------------
+No, but it's not an issue. We have your best interest. And you can request not to receive a newsletter. 
 
 
 
