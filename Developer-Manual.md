@@ -1,7 +1,11 @@
 
-# About Plastic-tableware SW project    
+# About Plastic-tableware SW project
+
+The Plastic-tableware team is working in the Agile Scrum-Sprint method:
+In the Scrum method of Agile software development, work is confined to a regular, repeatable work cycle, known as a sprint or iteration. Scrum sprints are one-week or two-week ling sprints.
+Below you can find a more detailed explanation of our team's initial work.    
   
-# How to get the code:
+# How to get the Code:
 The [Source Code ](https://github.com/reutnagar/plastic-tableware)is available in the directory code.
 
 # Skills Needed:
