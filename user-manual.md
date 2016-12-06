@@ -1,4 +1,3 @@
-user-manual
 # About Plastic-tableware project 
 (Manager’s and User’s System)
 
