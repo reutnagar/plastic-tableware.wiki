@@ -39,10 +39,36 @@ GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWE
 THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
 ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+# General information about directory structure and files of the project:
+
+In the Directory Code you can find the following directories and files:
+In the main directory, you will find the project's main web file.
+
+Managers – all of the manager's web pages.
+Volunteers - all of the volunteer's web pages.
+
+# Compiling
+
+We will compile through the Visual Studio compiler.
+
 # Debugging
 
 We will use the built-in Chrome DevTools to debug our project, 
 The Chrome Developer Tools (DevTools for short), are a set of web authoring and debugging tools built into Google Chrome. The DevTools provide web developers deep access into the internals of the browser and their web application. Use the DevTools to efficiently track down layout issues, set JavaScript breakpoints, and get insights for code optimization.
+
+# How to prepare a new version:
+
+The version number depends on the milestone we'll have during the project's development.
+
+# How to get a list of bugs and how to get a task to work on a bug:
+
+All bugs found will appear under the heading - 'Bug' in the Issues.
+To work on a bug you should follow the instructions below:
+
+Update the project task board, indicate you are working on a bug, and describe the bug,
+in addition check mark the label "in progress".
+Update the features list you are assigned to the bug.
+After working on the bug update the task board – mark the label as 'done'.
 
 
 
