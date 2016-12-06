@@ -18,7 +18,8 @@ No Need! All you need to do is to Register & Login (see below).                 
 ### Registration and  Logging In
 
 The System contains two main users:
-### ### THE USER:
+THE USER:  
+
 A user will have to register by filling in personal details:
 username, password, full name, ID, user type, telephone, email and address.
 
