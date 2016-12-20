@@ -15,6 +15,10 @@ we took care of first initialization of the DB connection, set up an environment
 We learned to operate the DB, run commands via Node.js driver for MongoDB. we made successful transactions from and to our local DB, and finally, we wrote an API that includes functions to use in the logic layer that is responsible of stock data.
 
 ###Making the Logic layer:
+We had to write the logic layer, queries to connect between to database and the view.
+We connected to a database, and we started to write queries, but then we ran into the problem of the distribution of the project and we have seen that our project without an organized format.
+So we stopped writing in favor of establishing the project and learning material in depth
+
 
 ###Making the View layer:
 
