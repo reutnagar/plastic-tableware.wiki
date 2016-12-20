@@ -24,6 +24,13 @@ So we stopped writing in favor of establishing the project and learning material
 We used routing in order to make a single page app, to increase users experience.
 We organized and changed the "admin's" template view according to our customer's (administrator's) needs. We also translated the view pages form English to Hebrew, according to the administrator's request. 
 
+Details of Pages:
+* Main Page: We are displaying to the manager, all the important data in order to make it easier for him to be be updated.
+* Orders: Displays all the orders in a table, plus displays special orders.
+* Stock: Displays a table of all the stock in the DB.
+* Statistics: Keeps the manager updated with all the statistics, using mathematical graphs and charts.
+* Users: Displays a table of all the users using the DB.
+
 ##Conclusions:
 
 After having all this experience, through this tough but rewording period of time, we want to refactor all the coding we have accomplished and start from the beginning... We still think we achieved a lot, but there is still room for improvements, so we are going to do it now, before is will be too late.
