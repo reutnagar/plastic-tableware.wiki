@@ -22,9 +22,11 @@ We learned to operate the DB, run commands via Node.js driver for MongoDB. we ma
 
 After having all this experience, through this tough but rewording period of time, we want to refactor all the coding we have accomplished and start from the beginning... We still think we achieved a lot, but there is still room for improvements, so we are going to do it now, before is will be too late.
 So, we want to re-structure our project, in 2 aspects:
+
 1. The folders structure aspect:
 we want to arrange the files to be more accessible, more easy to find, even for someone from outside.
 as well, we want to define different files for different modules- features, and define it unambiguously, in order to make writing and accessing the code much more easy.
+
 2. The code modularity aspect
 We would like to switch to using the MVC model, implemented with the languages we planned to use in the first place: Node.js, Angular... . We want to move to implementing a well built CRUD application, because after our searching and learning this model looked like the best way for us.
 
