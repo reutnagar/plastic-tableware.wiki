@@ -21,6 +21,8 @@ So we stopped writing in favor of establishing the project and learning material
 
 
 ###Making the View layer:
+We used routing in order to make a single page app, to increase users experience.
+We organized and changed the "admin's" template view according to our customer's (administrator's) needs. We also translated the view pages form English to Hebrew, according to the administrator's request. 
 
 ##Conclusions:
 
