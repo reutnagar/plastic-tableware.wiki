@@ -10,8 +10,11 @@
 
 ###Roles in this iteration
 Team Leader: Reut
+
 Stock code: Sarie(server side), Ruty(Admin side)
+
 Login code: Shani(server side), Tova(Admin side)
+
 Orders DB: Zehava Libby(server side)
 
 ##Iteration issues &images
