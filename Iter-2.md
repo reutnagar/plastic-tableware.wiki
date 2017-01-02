@@ -11,12 +11,12 @@
 ##meetings
 
 ##Code reviews
-(reviews)[]
+[reviews]()
 ##Implementation of class materials
 
 ##links
-(diagrams)[]
-(CRC cards)[]
+[diagrams]()
+[CRC cards]()
 
 ##Iteration summary
 
