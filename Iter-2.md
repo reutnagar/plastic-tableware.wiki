@@ -24,19 +24,19 @@ Orders DB: Zehava Libby(server side)
 
 [Project board: at end]()
 
-##Evaluation points
+###Evaluation points
 
-##meetings
+###meetings
 
-##Code reviews
+###Code reviews
 [reviews]()
-##Implementation of class materials
+###Implementation of class materials
 
-##links
+###links
 [diagrams]()
 [CRC cards]()
 
-##Iteration summary
+###Iteration summary
 We have a new policy of collaboration [here](https://github.com/reutnagar/plastic-tableware/wiki/Collaboration)
 
-##next iteration
+###next iteration
