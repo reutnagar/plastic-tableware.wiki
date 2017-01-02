@@ -17,12 +17,13 @@ Login code: Shani(server side), Tova(Admin side)
 
 Orders DB: Zehava Libby(server side)
 
-##Iteration issues &images
+###Iteration issues &images
 [Issues]()
 
-[Project board: at beginning]()
-
-[Project board: at end]()
+####Before we started
+![project board- Iteration start](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Iter2-project-board-start.JPG)
+####After we are done:
+![project board- Iteration end](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Iter2-project-board-start.JPG)
 
 ###Evaluation points
 
