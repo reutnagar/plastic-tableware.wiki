@@ -34,7 +34,8 @@ Orders DB: Zehava Libby(server side)
 ###Implementation of class materials
 
 ###links
-[diagrams]()
+This is our new MVC structure (with additional MVC-like in server side):
+![MVC structure](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/MVC_structure.png)
 
 [CRC cards]()
 
