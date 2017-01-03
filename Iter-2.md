@@ -35,7 +35,7 @@ Orders DB: Zehava Libby(server side)
 ###Implementation of class materials
 
 We Made the infrastructure to writing in Angular in the client side. We learned how to connect the server data and send it to the client properly.
-We used Routing in the server and client side as discribed in the class. 
+We used Routing in the server and client side as described in the class. 
 And, we are using common modules we also got introduced to in the Lab class.
 
 ###links
