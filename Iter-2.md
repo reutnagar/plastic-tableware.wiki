@@ -31,7 +31,12 @@ Orders DB: Zehava Libby(server side)
 
 ###Code reviews
 [reviews](https://github.com/reutnagar/plastic-tableware/wiki/Iteration2-reviews)
+
 ###Implementation of class materials
+
+We Made the infrastructure to writing in Angular in the client side. We learned how to connect the server data and send it to the client properly.
+We used Routing in the server and client side as discribed in the class. 
+And, we are using common modules we also got introduced to in the Lab class.
 
 ###links
 This is our new MVC structure (with additional MVC-like in server side):
@@ -45,3 +50,10 @@ Our Deployment diagram we are based on:
 We have a new policy of collaboration [here](https://github.com/reutnagar/plastic-tableware/wiki/Collaboration)
 
 ###next iteration
+
+In the next iteration we want to focus on additional features in Admin side, and creating the supporting infrastructure in the server side for them.
+We want to increase level of security as well, to match it to a real world scenario.
+Plus, we want to working on .html pages on the Customer, to prepare them for the appropriate code.
+
+###Thank You all who worked hard this Iteration!
+###Good Luck!
