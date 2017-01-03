@@ -23,7 +23,7 @@ Orders DB: Zehava Libby(server side)
 ####Before we started
 ![project board- Iteration start](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Iter2-project-board-start.JPG)
 ####After we are done:
-![project board- Iteration end](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Iter2-project-board-start.JPG)
+![project board- Iteration end](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Iter2-project-board-end.JPG)
 
 ###Evaluation points
 
