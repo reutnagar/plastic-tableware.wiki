@@ -18,7 +18,7 @@ Login code: Shani(server side), Tova(Admin side)
 Orders DB: Zehava Libby(server side)
 
 ###Iteration issues &images
-[Issues]()
+[Issues](https://github.com/reutnagar/plastic-tableware/milestone/3)
 
 ####Before we started
 ![project board- Iteration start](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Iter2-project-board-start.JPG)
