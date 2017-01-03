@@ -37,7 +37,9 @@ Orders DB: Zehava Libby(server side)
 This is our new MVC structure (with additional MVC-like in server side):
 ![MVC structure](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/MVC_structure.png)
 
-[CRC cards]()
+Our Deployment diagram we are based on:
+
+![Deployment](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Deployment%20Diagram.PNG)
 
 ###Iteration summary
 We have a new policy of collaboration [here](https://github.com/reutnagar/plastic-tableware/wiki/Collaboration)
