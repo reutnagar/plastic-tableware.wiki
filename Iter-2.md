@@ -64,5 +64,7 @@ In the next iteration we want to focus on additional features in Admin side, and
 We want to increase level of security as well, to match it to a real world scenario.
 Plus, we want to working on .html pages on the Customer, to prepare them for the appropriate code.
 
+[Issues for next iteration](https://github.com/reutnagar/plastic-tableware/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+3%22)
+
 ###Thank You all who worked hard this Iteration!
 ###Good Luck!
