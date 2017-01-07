@@ -1,12 +1,12 @@
 ##These are our coding results:
 
-Name | Role/Issue | Results/Review | Invention
+Name | Role/Issue | Results/Review | investment
 ------------ | ------------- |------------ | -------------|
-Sarie | Stock-server |   |   |
-Ruty | Stock-Admin (client)|   |   |
-Shani | Login-server |   |   |
-Tova | Login- Admin(client) |   |   |
-Zehava Libby| Orders- server |   |   |
+Sarie | Stock-server |   | X hours  |
+Ruty | Stock-Admin (client)|   | X hours  |
+Shani | Login-server |   |  X hours |
+Tova | Login- Admin(client) |   | X hours  |
+Zehava Libby| Orders- server |   | X hours  |
 
 ##Feedback:)
 
