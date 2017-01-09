@@ -2,7 +2,7 @@
 
 Name | Role/Issue | Results/Review | investment
 ------------ | ------------- |------------ | -------------|
-Sarie | Stock-server |   | 9 hours  |
+Sarie | Stock-server |   | 12 hours  |
 Ruty | Stock-Admin (client)|   | X hours  |
 Shani | Login-server |   |  X hours |
 Tova | Login- Admin(client) |   | X hours  |
