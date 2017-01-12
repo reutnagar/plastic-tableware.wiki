@@ -2,11 +2,11 @@
 
 Name | Role/Issue | Results/Review | investment
 ------------ | ------------- |------------ | -------------|
-Sarie | Stock-server |   | 12 hours  |
-Ruty | Stock-Admin (client)|   | 5 hours  |
-Shani | Login-server |   |  7+ hours |
-Tova | Login- Admin(client) |   | X hours  |
-Zehava Libby| Orders- server |   | X hours  |
+Sarie | Stock-server | Passed tests  | 12 hours  |
+Ruty | Stock-Admin (client)| Passed tests  | 5 hours  |
+Shani | Login-server | Passed tests |  7+ hours |
+Tova | Login- Admin(client) | Passed tests  | X hours  |
+Zehava Libby| Orders- server | Passed tests  | X hours  |
 
 ##Feedback:)
 
