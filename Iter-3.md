@@ -36,14 +36,12 @@ Due to unexpected issues, we did not have a meeting in this iteration. We solved
 ###Implementation Of Class Materials
 
 
-###Related Links
-This is our new MVC structure (with additional MVC-like in server side):
-![MVC structure](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/MVC_structure.png)
+###Related Links & Images
+This is a diagram to describe our payment functionality:
 
-Our Deployment diagram we are based on:
+![Payment](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Payment-With-Stripe.jpg)
 
-![Deployment](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Deployment%20Diagram.PNG)
-
+You can read more about it [here](https://stripe.com/docs)
 ###Iteration Summary
 
 
