@@ -2,7 +2,7 @@
 
 In this iteration we had to finish all the code to suite the requirements in the SRS we have. We accomplished almost all the goals we set at the beginning of the project, while writing high quality code and serving an amazing application as we wanted. 
 
-As we were developing features of our app we considered again adding a login in the customer side, but we found it redundant and less important than enhancing the quality and reliability of the other features in the project. so we gave up on this feature, investing more time on basic powerful functionality.
+As we were developing features of our app we considered again adding a login in the customer side, but we found it redundant and less important than enhancing the quality and reliability of the other features in the project. so we gave up on this feature, putting more efforts and time on basic powerful functionality.
 
 ###Iteration goals
 
