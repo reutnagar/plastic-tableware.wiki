@@ -5,6 +5,13 @@
 In this iteration we were trying to provide all basic functionality in order to create a running application.
 We built a basic Customer app that includes just the required steps for making an order. In Admin's dashboard we added the full features of editing he stock database and all together create a nice running application.
 
+###Evaluation Points
+
+1. Admin side: 20 points
+2. Client side: 60 points
+3. Server: 20 points
+
+Total: 100 points
 ###Roles in this iteration
 
 Team Leader: Reut
