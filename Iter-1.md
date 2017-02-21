@@ -35,6 +35,14 @@ Details of Pages:
 * Statistics: Keeps the manager updated with all the statistics, using mathematical graphs and charts.
 * Users: Displays a table of all the users using the DB.
 
+###Evaluation Points
+
+1. First Initialization: 25 points
+2. Creating the DataBase layer: 25 points
+3. Making the Logic layer: 25 points
+4. Making the View layer: 25 points
+
+Total: 100 points
 ###Iteration issues &images
 [Issues Of this Iteration](https://github.com/reutnagar/plastic-tableware/milestone/2)
 
