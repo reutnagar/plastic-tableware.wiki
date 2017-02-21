@@ -59,6 +59,9 @@ Our Deployment diagram we are based on:
 
 ![Deployment](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Deployment%20Diagram.PNG)
 
+###Testing
+we did manual testing, and fixed what was wrong.
+
 ###Iteration Summary
 We have a new policy of collaboration [here](https://github.com/reutnagar/plastic-tableware/wiki/Collaboration)
 
