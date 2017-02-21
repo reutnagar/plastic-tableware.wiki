@@ -47,6 +47,9 @@ This is a diagram to describe our new payment functionality:
 
 You can read more about it [here](https://stripe.com/docs)
 
+###Testing
+we did manual testing, and fixed what was wrong.
+
 ###Iteration Summary
 
 Our application is now combined of three mini- apps:
