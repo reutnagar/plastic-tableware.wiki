@@ -12,6 +12,7 @@ We built a basic Customer app that includes just the required steps for making a
 3. Server: 20 points
 
 Total: 100 points
+
 ###Roles in this iteration
 
 Team Leader: Reut
