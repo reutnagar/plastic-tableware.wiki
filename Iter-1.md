@@ -73,6 +73,9 @@ as well, we want to define different files for different modules- features, and 
 ####2. The code modularity aspect
 We would like to switch to using the MVC model, implemented with the languages we planned to use in the first place: Node.js, Angular... . We want to move to implementing a well built CRUD application, because after our searching and learning this model looked like the best way for us.
 
+###Testing
+we did manual testing, and fixed what was wrong.
+
 ###Next Iteration
 
 In the beginning of the next iteration we will work on those both changes, and after that we will keep coding as we like, providing more features, but this time- keep is easy, simple and accessible!
