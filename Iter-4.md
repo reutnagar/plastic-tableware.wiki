@@ -7,6 +7,13 @@ As we were developing features of our app we considered again adding a login in 
 ###Iteration goals
 
 
+###Evaluation Points
+
+1. Admin side: 20 points
+2. Client side: 60 points
+3. Server: 20 points
+
+Total: 100 points
 
 ###Roles in this iteration
 
