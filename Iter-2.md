@@ -8,6 +8,14 @@
    2. Login
 3. Infrastructure to orders DB in server side
 
+###Evaluation Points
+
+1. Moving to MVC model: 30 points
+2. Enabling basic features: 55 points
+3. Infrastructure to orders DB: 15 points
+
+Total: 100 points
+
 ###Roles in this iteration
 
 Team Leader: Reut
