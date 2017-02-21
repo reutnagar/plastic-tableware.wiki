@@ -34,6 +34,9 @@ Our Deployment diagram we are based on:
 
 ![Deployment](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Deployment%20Diagram.PNG)
 
+###Testing
+we did manual testing, and fixed what was wrong.
+
 ###Iteration Summary
 
 ###Next Iteration
