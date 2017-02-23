@@ -17,19 +17,16 @@
 •	השמת דגש על פיתוחים שכדאי לחשוב עליהם מראש, לפני כתיבת הקוד עצמו.<br/>
 
 
-###**תוכן**</br>
-<br/>[UML תיאור מבנה הפרויקט בעזרת דיאגראמות](https://github.com/reutnagar/plastic-tableware/wiki/uml)
+###**תוכן**
 
-</br>[שמירת נתונים – Persistence](https://github.com/reutnagar/plastic-tableware/wiki/Presistent-and-Non-Functional-Requirements)
+[UML תיאור מבנה הפרויקט בעזרת דיאגראמות](https://github.com/reutnagar/plastic-tableware/wiki/uml)
 
-</br>[risk table](https://github.com/reutnagar/plastic-tableware/wiki/Product-Capabilities)
-</br>
-</br>
+[שמירת נתונים – Persistence](https://github.com/reutnagar/plastic-tableware/wiki/Presistent-and-Non-Functional-Requirements)
+
+[risk table](https://github.com/reutnagar/plastic-tableware/wiki/Product-Capabilities)
 
 [תיעוד המוצר-product documentation](https://github.com/reutnagar/plastic-tableware/blob/master/pruduct%20%20documentation.pdf)
-</br>
 
-####design decisions
 
 [ ניהול סיכונים-risk managment](https://github.com/reutnagar/plastic-tableware/blob/master/risk%20managment.pdf)
 
