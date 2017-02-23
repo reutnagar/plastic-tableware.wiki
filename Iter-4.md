@@ -1,4 +1,4 @@
-#Iteration 4: 
+#Iteration 4: Final Product
 
 In this iteration we had to finish all the code to suite the requirements in the SRS we have. We accomplished almost all the goals we set at the beginning of the project, while writing high quality code and serving an amazing application as we wanted. 
 
