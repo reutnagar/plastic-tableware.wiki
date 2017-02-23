@@ -25,10 +25,10 @@
 
 [risk table](https://github.com/reutnagar/plastic-tableware/wiki/Product-Capabilities)
 
-[תיעוד המוצר-product documentation](https://github.com/reutnagar/plastic-tableware/blob/master/pruduct%20%20documentation.pdf)
+[תיעוד המוצר-product documentation](https://github.com/reutnagar/plastic-tableware/blob/master/docs/pruduct%20%20documentation.pdf)
 
 
-[ ניהול סיכונים-risk managment](https://github.com/reutnagar/plastic-tableware/blob/master/risk%20managment.pdf)
+[ ניהול סיכונים-risk managment](https://github.com/reutnagar/plastic-tableware/blob/master/docs/risk%20managment.pdf)
 
 [User Manual](https://github.com/reutnagar/plastic-tableware/wiki/User-Manual)
 
