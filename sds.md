@@ -21,7 +21,7 @@
 
 [UML תיאור מבנה הפרויקט בעזרת דיאגראמות](https://github.com/reutnagar/plastic-tableware/wiki/uml)
 
-[שמירת נתונים – Persistence](https://github.com/reutnagar/plastic-tableware/wiki/Presistent-and-Non-Functional-Requirements)
+[Persistence and Non-Functional-Requirements](https://github.com/reutnagar/plastic-tableware/wiki/Presistent-and-Non-Functional-Requirements)
 
 [Product-Capabilities](https://github.com/reutnagar/plastic-tableware/wiki/Product-Capabilities)
 
