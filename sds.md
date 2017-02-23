@@ -23,7 +23,7 @@
 
 [שמירת נתונים – Persistence](https://github.com/reutnagar/plastic-tableware/wiki/Presistent-and-Non-Functional-Requirements)
 
-[risk table](https://github.com/reutnagar/plastic-tableware/wiki/Product-Capabilities)
+[Product-Capabilities](https://github.com/reutnagar/plastic-tableware/wiki/Product-Capabilities)
 
 [תיעוד המוצר-product documentation](https://github.com/reutnagar/plastic-tableware/blob/master/docs/pruduct%20%20documentation.pdf)
 
