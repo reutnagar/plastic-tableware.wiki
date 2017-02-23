@@ -1,1 +1,1 @@
-![](https://github.com/reutnagar/plastic-tableware/blob/master/images/Deployment%20Diagram.PNG)
+![](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Deployment%20Diagram.PNG)
