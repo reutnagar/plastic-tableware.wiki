@@ -30,3 +30,5 @@
 </br>
 
 [ ניהול סיכונים-risk managment](https://github.com/reutnagar/plastic-tableware/blob/master/risk%20managment.pdf)
+
+[User Manual](https://github.com/reutnagar/plastic-tableware/wiki/Developer-Manual)
