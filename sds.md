@@ -22,12 +22,14 @@
 
 </br>[שמירת נתונים – Persistence](https://github.com/reutnagar/plastic-tableware/wiki/Presistent-and-Non-Functional-Requirements)
 
-</br>[risk table](https://github.com/reutnagar/plastic-tableware/wiki/Risk table)
+</br>[risk table](https://github.com/reutnagar/plastic-tableware/wiki/Product-Capabilities)
 </br>
 </br>
 
 [תיעוד המוצר-product documentation](https://github.com/reutnagar/plastic-tableware/blob/master/pruduct%20%20documentation.pdf)
 </br>
+
+####design decisions
 
 [ ניהול סיכונים-risk managment](https://github.com/reutnagar/plastic-tableware/blob/master/risk%20managment.pdf)
 
