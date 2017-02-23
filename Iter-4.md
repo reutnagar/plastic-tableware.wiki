@@ -45,6 +45,7 @@ Our Deployment diagram we are based on:
 we did manual testing, and fixed what was wrong.
 
 ###Iteration Summary
+##Project Summary
 
 ###Security
 
