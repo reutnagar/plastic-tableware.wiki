@@ -27,10 +27,15 @@ Total: 100 points
 ###Roles in this iteration
 
 Sarie: Shopping cart, Orders, bugs
+
 Ruty: Shopping cart, Orders, bugs
+
 Shani: Payment
+
 Tova: Email, bugs
+
 Zehava Libby: Shopping cart
+
 Reut: finish and Heroku
 
 ###Iteration issues &images
@@ -66,7 +71,7 @@ we did manual testing, and fixed what was wrong.
 
 We finished all order proccess in customer side. all data is applied to DB.
 in Admin side the data can be seen and edited.
-We have a running e-commerce shop now, with mangability options.
+We have a full e-commerce shop now, with mangability options.
 
 ##Project Summary
 
