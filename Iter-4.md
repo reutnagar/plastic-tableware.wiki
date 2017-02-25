@@ -6,7 +6,8 @@ As we were developing features of our app we considered again adding a login in 
 
 ###Iteration goals
 
-
+In this iteration we wanted to accomplish the following tasks:
+- 
 ###Evaluation Points
 
 1. Admin side: 20 points
@@ -21,10 +22,17 @@ Total: 100 points
 ###Iteration issues &images
 [Issues Of this Iteration](https://github.com/reutnagar/plastic-tableware/milestone/5)
 
-####Before we started
-![project board- Iteration start](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Iter2-project-board-start.JPG)
-####After we are done:
-![project board- Iteration end](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Iter2-project-board-end.JPG)
+####Payment with PayPal
+Payment flow:
+
+![Payment flow](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/payment_flow_paypal.png)
+
+API usage:
+
+![API paypal](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/API_flow_paypal.gif)
+
+####After we are done with this iteration:
+![project board- Iteration end](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/project_board_after_iter4.PNG)
 
 ###Meetings
 
@@ -35,16 +43,11 @@ We discussed issues over the phone.
 
 ###Implementation Of Class Materials
 
-
-###Related Links
-Our Deployment diagram we are based on:
-
-![Deployment](https://github.com/reutnagar/plastic-tableware/blob/master/docs/images/Deployment%20Diagram.PNG)
-
 ###Testing
 we did manual testing, and fixed what was wrong.
 
 ###Iteration Summary
+
 ##Project Summary
 
 ###Security
