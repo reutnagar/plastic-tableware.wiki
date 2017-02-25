@@ -7,17 +7,31 @@ As we were developing features of our app we considered again adding a login in 
 ###Iteration goals
 
 In this iteration we wanted to accomplish the following tasks:
-- 
+ - Shopping cart in client
+ - Email sending to admin and customer
+ - Payment with PayPal
+ - resolving bugs found all over development proccess
+ - testing and finish...
+
 ###Evaluation Points
 
-1. Admin side: 20 points
-2. Client side: 60 points
-3. Server: 20 points
+1. Shopping cart in client: 40 points
+2. Email sending: 10 points
+3. Payment: 10 points
+4. Orders: 10 points
+4. Bugs: 20 points
+5. testing and finish: 10 points
 
 Total: 100 points
 
 ###Roles in this iteration
 
+Sarie: Shopping cart, Orders, bugs
+Ruty: Shopping cart, Orders, bugs
+Shani: Payment
+Tova: Email, bugs
+Zehava Libby: Shopping cart
+Reut: finish and Heroku
 
 ###Iteration issues &images
 [Issues Of this Iteration](https://github.com/reutnagar/plastic-tableware/milestone/5)
@@ -43,10 +57,16 @@ We discussed issues over the phone.
 
 ###Implementation Of Class Materials
 
+
+
 ###Testing
 we did manual testing, and fixed what was wrong.
 
 ###Iteration Summary
+
+We finished all order proccess in customer side. all data is applied to DB.
+in Admin side the data can be seen and edited.
+We have a running e-commerce shop now, with mangability options.
 
 ##Project Summary
 
