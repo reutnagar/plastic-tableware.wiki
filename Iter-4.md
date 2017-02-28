@@ -69,20 +69,26 @@ we did manual testing, and fixed what was wrong.
 
 ###Iteration Summary
 
-We finished all order proccess in customer side. all data is applied to DB.
+We finished all order process in customer side. all data is applied to DB.
 in Admin side the data can be seen and edited.
-We have a full e-commerce shop now, with mangability options.
+We have a full e-commerce shop now, with manageability options.
 
 ##Project Summary
 
 ###Security
 
-###Developmenet process
+The admin side had to be secured, and we implemented it with a login procedure that had to be done by any client trying to enter admin's app. we wanted to make the login as secured as possible, with tokens and without saving the password directly to DB, but due to time limits we could to offer this, so we compromised on a less secured solution that includes saving the password to DB. 
+
+It is a suggested improvement to enhance security if we will continue developing this app.
+###Development process
 
 ###Tools and Processes
 
 ###Values of our team
 
+We tried to work as a team, all members were involved in development and decisions through our project. we had open communication, and open mind to listening to other's ideas. that is the reason that our project was very flexible and changed technologies and structures so easily: we started in regular coding, then Ruty suggested to moving to MVC model, and we did it successfully. later we changed the payment process from stripe to PayPal, according to Shani's recommendation, etc.
+
+We found working on this project as challengind and self- promoting, but also a lot of fun!!
 ###Course Material
 
 ##Project Reflection
