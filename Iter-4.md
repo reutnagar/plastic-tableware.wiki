@@ -73,7 +73,7 @@ We finished all order process in customer side. all data is applied to DB.
 in Admin side the data can be seen and edited.
 We have a full e-commerce shop now, with manageability options.
 
-##Project Summary
+#Project Summary
 
 ###Security
 
@@ -91,7 +91,7 @@ We tried to work as a team, all members were involved in development and decisio
 We found working on this project as challengind and self- promoting, but also a lot of fun!!
 ###Course Material
 
-##Project Reflection
+#Project Reflection
 
 ###Thank You all who worked hard this Iteration!
 
