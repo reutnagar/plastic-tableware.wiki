@@ -60,9 +60,6 @@ We discussed issues over the phone.
 ###Code Reviews
 [reviews](https://github.com/reutnagar/plastic-tableware/wiki/Iteration4-reviews)
 
-###Implementation Of Class Materials
-
-
 
 ###Testing
 we did manual testing, and fixed what was wrong.
