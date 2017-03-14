@@ -100,9 +100,42 @@ We started working on the admin side and when we saw we were progressing - we st
 We tried to work as a team, all members were involved in development and decisions through our project. we had open communication, and open mind to listening to other's ideas. that is the reason that our project was very flexible and changed technologies and structures so easily: we started in regular coding, then Ruty suggested to moving to MVC model, and we did it successfully. later we changed the payment process from stripe to PayPal, according to Shani's recommendation, etc.
 
 We found working on this project as challengind and self- promoting, but also a lot of fun!!
-###Course Material
 
 #Project Reflection
+
+###Lessons Learned
+
+1. Teamwork -A team leader is essential!
+To create a good working environment with participation of all the staff members. It is a must to set a team leader who will be responsible for a fair division of the tasks, monitoring implementation of the functions and quality, stimulating the team workers and getting them into the project atmosphere.
+The team leader needs to be involved and understand the project (not really the code itself- but a good understanding of all parts of the project), and available - in case anyone of the teammates gets stuck - they can communicate with the leader and get help or replace a task,
+Thorough - to check that each team worker did her job the best way possible, with a strong personality - in order for everyone to work seriously, but nevertheless pleasant –in order for us to have a good  atmosphere and everyone will be eager to work.
+From our own experience in this project - which was the most important turning point in our project and raised it a few levels above - was the fact that we decided to have a team leader. Reut was chosen as the appropriate person for the job and did it perfectly !!!
+And thanks to her - the product that’s right here before you .....
+2. Modular programming -in large-scaled projects with a number of participants, it is recommended  to have an organized project structure, so each of the participants will be able to know what he has to work on and where he must write code. At first we worked on the project with no particular order until we saw that not everyone is familiar with the whole project and  not exactly knowing where their code belongs, causing confusion and a decision to change the project structure to an MVC model structure.
+This change also helped us work with github - Every girl had a role that included writing specific files, so there weren’t (almost ....) any ‘merging’ issues and there was a neat division of tasks.
+3. Writing lots of functions before their implementation - at the beginning of the project we tried to run as fast as possible knowing that we had an especially large scaled project, which caused a lot of code written but never implemented. At first we learned mongoDB in the class and immediately we ran to write functions .
+The next lesson we learned mongoose and its benefits against mongoDB , prompting a rethinking and a decision to switch to mongoose, and deleting lots of lines of code (the basic functionality of the db that passed tests). 
+Likewise, a lot of functions were written and tested assuming that they will be touched in the future - but it did not happen because of lack of time. Some functions have not been implemented and some had to be amended to suit the purpose.
+This resulted in much wastage of valuable time and resources.
+Challenges and risks 
+We had many challenges in our project:
+* Teamwork - expanded up.
+* Coping with a large volume of work in a short time period. Our project was complicated - it included two separate sites, and what made it hard and what made the project more complicated was the fact that the site contains information and data in real time, and acts accordingly.
+* time planning and priorities - our website provided endless possibilities and processes you can go with, and we had to decide what is more important and  what comes first in terms of writing code. Of course, decisions about priorities were according to customer requirements.
+*Division of duties in a fair way - helped decide the coronation of the team leader.
+* Self-learning of languages and tools we had never heard of before or learned the basics in lectures and practices, and we had to expand our knowledge on these topics, and adapt them to our needs.
+ Github helped us very much in our project. It’s  hard to think about how we would work in a team without it (it seems to us that in any future project we will use this tool .....)
+* Transferring  customer’s (who doesn’t come from a programming background) requirements to code - the customer came from the business world and did not understand a word in code or programmatic terms, and we had to clarify things to get what we needed to do in terms of code.
+Likewise, there were irrational things that he requested- like the option for customers to order over the phone -and the site will provide information in real time ....
+
+###Course Material
+*Github helped us very much and it’s hard for us to see ourselves working without it.
+github helped us set ourselves goals, see what we did, compared to what else was left to do, to mark  with labels what bugs have yet to be arranged, but in the meantime we do not want to dwell on them, and more ....
+github also helped us very much with team effort – Allowed the Team leader to divide tasks and assign them to specific girls, allowed tracking task performance, adding tasks to girls that finished their job and more ....
+Likewise, it gave us the option to work in parallel while each girl was working on her own part, each one could keep up with the tasks of the other girls by reading the commits, and urged us to work (comparing each other’s commits ....)
+It seems to us that from now on every team project we’ll be using it .....
+* A range of subjects taught in lectures and exercises gave us an excellent base to rely on. We used Angular, NodeJs, mongoose that were taught in class and helped us with the self-learning. Likewise, in practice lessons we got help with specific problems that we had.
+Of course, we got help as well in the tutorials that were added towards the end of the project ...
 
 ###Thank You all who worked hard this Iteration!
 
