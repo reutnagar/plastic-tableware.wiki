@@ -70,7 +70,8 @@ We finished all order process in customer side. all data is applied to DB.
 in Admin side the data can be seen and edited.
 We have a full e-commerce shop now, with manageability options.
 
-#Project Summary
+#Project Summary 
+link to partial summary in Hebrew [here](https://github.com/reutnagar/plastic-tableware/blob/master/docs/%D7%90%D7%99%D7%98%D7%A8%D7%A6%D7%99%D7%94%204.txt)
 
 Our project is built of an Admin site, which to enter, it requires a username and password – in the site, the manager can get information on inventory status in real-time,  insert new products to the inventory, delete products, update products and more.
 Likewise,the manager can get information on purchases that were made on the store site.
